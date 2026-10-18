@@ -1,66 +1,54 @@
 # Roc (programming language)
 
-### Description:
+### Description
 
-Roc is a functional, compile-to-binary programming language that introduces a new layer of abstraction into the technology stack. The language offers a statically typed system to simplify refactoring, build low-level applications and support embedded systems. It also offers some key capabilities associated with functional programming, such as isolation of code and separation of behavior and data.
+Roc is a fast, friendly, functional programming language. It is statically typed with full type inference: the compiler can work out the type of every expression in a program, even when there are no type annotations at all. Roc compiles to machine code or WebAssembly.
 
-### Developed by:
+A distinctive part of Roc is its platform model. Every Roc application runs on exactly one platform, which pairs a Roc API with a "host" written in a lower-level language such as C, Rust or Zig. The platform decides what the application can do (for example run as a command-line tool, a web server or a plugin), while the application itself is written in pure Roc.
 
-Roc was spearheaded by Richard Feldman, who made major contributions to Elm. Richard Feldman took on the task of creating Roc programming language for NoRedInk, working full-time on the project. The language already has 12,660 commits, bringing in experienced contributors to the project.
+### Developed by
 
-### Developed in:
+Roc was created by Richard Feldman, who is known for his work in the Elm community, and is built by open source contributors in the [roc-lang](https://github.com/roc-lang) GitHub organisation. The project follows a BDFN ("benevolent dictator for now") leadership model.
 
-The Roc programming language is still in development and not yet ready for a 0.1 release. ROC, short for Revolutionary Object-oriented C, has a fascinating history that traces back to its origins in the early 2000s. Spearheaded by a group of visionary developers, ROC aimed to bring a fresh perspective to the programming world. Over the years, it has undergone significant transformations, with key influencers shaping its trajectory.
+### Developed in
 
-### Sponsored by:
+Work on Roc began around 2019; the [roc-lang/roc](https://github.com/roc-lang/roc) repository dates from January 2019. The original compiler was written in Rust. In 2025 the team started rewriting it from scratch in Zig, and the new compiler reached feature parity with the old one in July 2026.
 
-The Roc programming language is sponsored by the Roc Programming Language Foundation, a nonprofit charity that pays open-source contributors to develop Roc. Corporate sponsors of Roc include Vendr, RWX, Tweede golf, ohne-makler, and Decem. Additionally, individuals and organizations can donate to Roc's development through GitHub Sponsors and Liberapay, with all donations going through the Roc Programming Language Foundation.
+### Sponsored by
 
-### Brief History:
+Donations go through the Roc Programming Language Foundation, a US 501(c)(3) nonprofit that funds contributors to work on Roc. As of October 2026, the corporate sponsors listed on the Roc website are Lambda Class, ohne-makler and Martian, alongside many individual sponsors.
 
-The Roc programming language is a functional, compile-to-binary language that was developed with the goal of creating a fast, friendly, and functional language for building fast and running fast. It was inspired by the Elm programming language, which has a fantastic language design. The Roc language was spearheaded by Richard Feldman, who made major contributions to its development.
+### Brief History
 
-### Advantages:
+Roc describes itself as "a direct descendant of Elm". It keeps Elm's focus on friendliness, helpful compiler errors and pure functional programming, and brings it outside the browser to command-line tools, servers and other native programs. The name refers to the mythical bird, and its origami bird logo is a nod to Elm's tangram logo.
 
-The Roc programming language has several advantages, including:
-- **Ease of testing**: Roc allows developers to pull out different elements and test each function separately, making it easier to pinpoint problem areas and perfect one-off functionality.
-- **Readability**: Roc is a functional coding language that many developers find aesthetically pleasing. Its straightforward syntax prioritizes readability and ease of use, making it accessible to beginners.
-- **Performance**: Roc is generally faster than dynamic or gradual languages, and its programs should have almost strictly less runtime overhead than equivalent programs written in other languages. Benchmark testing has shown that Roc is as fast as C++ and faster than Go.
-- **Safety**: Roc offers built-in protections to keep amateur programmers from making mistakes that could damage their computers. It is also a memory-safe language with automatic memory management, which reduces the risk of memory-related errors.
-- **Versatility**: Roc's fusion of object-oriented programming and reactivity equips developers to work on diverse projects. It is targeted for use as a low-level language, making it suitable for backend applications.
+The project spent its first years on a compiler written in Rust. Architectural problems across several compiler phases, along with slow build times, led the team to rewrite the compiler in Zig instead of fixing it piece by piece. After reaching feature parity in July 2026, the team aims to ship Roc's first numbered release, 0.1.0, later in 2026.
 
-Overall, Roc's simplicity, readability, performance, safety, and versatility make it a promising language for developers to consider.
+### Advantages
 
-### Use Cases:
+- **Type inference**: every type in a program can be inferred, so annotations are optional but are still checked when present.
+- **Simple functional design**: a single paradigm with a small number of simple language primitives keeps code predictable and easy to test.
+- **Performance**: Roc compiles to native machine code or WebAssembly and is designed to "build fast and run fast".
+- **Platforms**: one language can target very different environments, and each application can only do the I/O its platform exposes.
+- **Friendliness**: the syntax, compiler messages and bundled tools are all designed with ease of use in mind.
 
-The Roc programming language is still in development, and its use cases are not yet fully established. However, based on its design and features, some potential use cases for Roc include:
-- **Backend development**: Roc is targeted for use as a low-level language, making it suitable for backend applications.
-- **Memory-safe programming**: Roc offers built-in protections to keep amateur programmers from making mistakes that could damage their computers. It is also a memory-safe language with automatic memory management, which reduces the risk of memory-related errors.
-- **Performance**: Roc is generally faster than dynamic or gradual languages, and its programs should have almost strictly less runtime overhead than equivalent programs written in other languages.
-- **Versatility**: Roc's fusion of object-oriented programming and reactivity equips developers to work on diverse projects.
-- **Testing**: Roc allows developers to pull out different elements and test each function separately, making it easier to pinpoint problem areas and perfect one-off functionality.
-- **Developing new languages**: Roc's creator, Richard Feldman, has mentioned that the development of programming languages in general has not kept up with the rapid pace of technology. Roc's design and features may help in the development of new languages that cater to the needs of modern software development.
+### Use Cases
 
-As Roc continues to develop and gain traction, its use cases may expand and become more clearly defined.
+Roc has not had a numbered release yet, so today it is mostly used for experiments and hobby projects. Its platform model is aimed at:
 
-### Future Outlook:
+- command-line tools and scripts;
+- web servers;
+- embedding Roc in programs written in other languages, for example as a plugin or scripting language;
+- WebAssembly, including running the full compiler in the browser without a backend server.
 
-The future outlook of the Roc programming language appears promising, with ongoing development and growing community involvement. Some key points from the search results include:
-- **Funding and Development**: The development of Roc is being funded, and the language is actively being developed, with a growing number of contributors and core developers.
-- **Simplicity and Readability**: Roc prioritizes simplicity and readability, offering an accessible entry point for beginners and equipping developers to work on diverse projects.
-- **Versatility and Safety**: The language's fusion of object-oriented programming and reactivity, along with its built-in protections and memory safety, make it suitable for various applications and contribute to a safer programming experience.
-- **Performance and Testing**: Roc's focus on performance and ease of testing, including the ability to pull out different elements and test each function separately, positions it as a language with potential for a wide range of use cases.
-- **Community and Involvement**: The language has a growing community of developers, and individuals are encouraged to get involved in its development.
+### Future Outlook
 
-In summary, the future outlook for Roc is characterized by ongoing development, a focus on simplicity, versatility, and safety, as well as a growing community of developers and contributors. As the language continues to evolve, it may offer a compelling option for various programming tasks and projects.
+The next goal is version 0.1.0, the first numbered release, built on the new Zig compiler. The rewrite also made room for features such as hot code loading and better cross-compilation. Until 0.1.0 ships, the language and its tools can still change between builds.
 
-### How to Learn:
+### How to Learn
 
-To learn the Roc programming language, you can follow these steps:
-- **Explore the Roc GitHub repository**: Visit the [Roc GitHub repository](https://github.com/roc-lang/roc) to learn more about the language, its development, and its community.
-- **Read tutorials and guides**: There are several tutorials and guides available online that can help you understand the basics of Roc. For example, the [Roc Programming Language Foundation's tutorial](https://www.roc-lang.org/tutorial) covers how to build Roc applications, write tests, and use the REPL (Read-Eval-Print Loop). Another guide provides an overview of Roc's basics, advanced features, and practical applications.
-- **Learn from existing resources**: While there may not be a comprehensive list of resources available yet, you can start by learning from existing resources like the Roc Programming Language Foundation's tutorial and the guide on CodeAvail.
-- **Join the Roc community**: Engage with the Roc community on platforms like Zulip Chat to ask questions, seek clarification, and get support from experienced developers.
-- **Practice and experiment**: As you learn Roc, try writing your own applications and experimenting with different features and concepts. This will help you gain hands-on experience and deepen your understanding of the language.
-
-Remember that learning a programming language is a continuous process, and it's essential to embrace challenges, seek out resources, and enjoy the journey of becoming proficient in Roc programming.
+- **Official website**: [roc-lang.org](https://www.roc-lang.org) has an overview of the language and a FAQ.
+- **Tutorial**: the [mini tutorial for the new compiler](https://github.com/roc-lang/roc/blob/main/docs/mini-tutorial-new-compiler.md) in the Roc repository.
+- **Examples**: [roc-lang.org/examples](https://www.roc-lang.org/examples), built and tested with the current compiler.
+- **Source code**: [github.com/roc-lang/roc](https://github.com/roc-lang/roc).
+- **Community**: the [Roc Zulip chat](https://roc.zulipchat.com) is the most active place to ask questions, and there is a monthly online meetup.
