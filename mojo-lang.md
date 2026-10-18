@@ -1,40 +1,48 @@
 # Mojo (programming language)
 
+### Description
 
-### Description:
+Mojo is a programming language from Modular for writing high-performance code that runs on CPUs, GPUs and other accelerators. It uses Python-style syntax and can import and call Python libraries, while adding features for systems programming such as static types, compile-time metaprogramming and an ownership model for memory safety. Mojo is also the language behind Modular's MAX platform for AI inference.
 
-Mojo is a programming language developed by Modular Inc., initially released internally in September 2022. It was created to address the complexities of programming across the entire stack in the field of machine learning and artificial intelligence (AI). The language offers innovative and scalable features, including powerful compile-time metaprogramming, adaptive compilation techniques, and caching throughout the compilation flow. Mojo aims to target accelerators and heterogeneous systems commonly used in AI, making it uniquely suited for this field.
+### Developed by
 
-### Developed by:
+Mojo is developed by Modular Inc., a company founded in 2022 by Chris Lattner, the creator of LLVM, Clang and Swift, and Tim Davis, who previously worked on machine learning infrastructure at Google. Qualcomm acquired Modular in July 2026, and Mojo continues as a Modular product.
 
-Mojo was developed by Modular Inc., a company founded by Chris Lattner, the original architect of the Swift programming language, and Tim Davis, an ML thought leader at Google. The founders' expertise and vision have contributed to Mojo's development.
+### Developed in
 
-### Developed in:
+Mojo was first built inside Modular in 2022 and was announced publicly in May 2023, when it became available in a browser playground. A local SDK followed for Linux in September 2023 and for macOS in October 2023. Mojo 1.0 was released on 11 August 2026, and a week later Modular open sourced the compiler and toolchain under the Apache 2.0 licence with LLVM exceptions. The compiler is built on MLIR, the compiler framework Lattner's team started at Google.
 
-An initial build of Mojo was introduced by Modular Inc. in September 2022. Since then, it has undergone further development to become a viable and innovative programming language.
+### Sponsored by
 
-### Sponsored by:
+Mojo is funded and developed by Modular, which is now part of Qualcomm.
 
-Mojo leverages the Multi-Level Intermediate Representation (MLIR) compiler framework to power its advanced compilation features. MLIR, initially started at Google and continued at Modular, has been widely adopted in the machine learning accelerator community for its ability to build domain-specific compilers.
+### Brief History
 
-### Brief History:
+Mojo's history is rooted in the challenges of AI and machine learning programming. While building a unified AI infrastructure, Modular's founders found that existing languages could not target modern chips and accelerators well while staying easy to use, so they created a new one. Early on, Mojo was pitched as a future superset of Python; Modular has since stepped back from full Python compatibility and focused on a Python-like language designed for performance. The standard library was open sourced in March 2024, and the rest of the compiler followed after the 1.0 release in August 2026.
 
-Mojo's history is rooted in the challenges of AI and machine learning programming. The founders of Modular Inc. recognized the need for a new programming language as they encountered complexities while unifying AI infrastructure. They found existing languages lacking in support for modern chip architectures and accelerators. This realization led to the development of Mojo, with a focus on providing a powerful and unified solution for AI workloads.
+### Advantages
 
-### Advantages:
+- **Familiar syntax**: Mojo looks like Python and can call existing Python code, which lowers the barrier for Python developers.
+- **Performance**: Mojo is compiled and gives low-level control over memory, SIMD and parallelism.
+- **Hardware portability**: the same language is used to program CPUs and GPUs from several vendors, without a vendor-specific language such as CUDA.
+- **Memory safety**: an ownership and borrowing model, similar in spirit to Rust's, catches many memory errors at compile time.
+- **Metaprogramming**: powerful compile-time parameters let libraries generate code specialised for each use.
 
-Mojo offers several advantages over Python, a dominant language in the AI and machine learning fields. It provides compatibility with the Python ecosystem while introducing features for high-performance and low-level programming. Its hybrid type system allows developers to choose between static and dynamic typing for optimal control and predictability. Additionally, Mojo incorporates concepts like the borrow checker from Rust, enhancing memory safety.
+### Use Cases
 
-### Use Cases:
+- **AI kernels and models**: high-performance kernels for Modular's MAX inference platform are written in Mojo.
+- **GPU programming**: writing GPU code in a single language that also runs on the CPU.
+- **Speeding up Python**: moving performance-critical parts of a Python program into Mojo.
+- **Systems programming**: general low-level code where control over memory and performance matters.
 
-Mojo's syntax and features are exemplified through the use of keywords like "fn" for creating typed, compiled functions and "struct" for memory-optimized alternatives to classes. The language's compatibility with Project Jupyter and its ability to call existing Python code demonstrate its versatility and ease of adoption within the Python ecosystem.
-Mojo's development progress is evident in its accessibility. It became accessible through browsers in May 2023 and is available locally on Linux systems since September 2023. These milestones reflect the language's evolution and readiness for use.
+### Future Outlook
 
-### Future Outlook:
+With version 1.0, Modular has committed to keeping the 1.x series mostly additive, so existing code should keep working. Outside contributions to the compiler are not accepted yet, but Modular aims to start accepting them by the end of 2026, and native Windows support is in development alongside Linux and macOS. Under Qualcomm, Mojo is positioned as part of a wider push to offer an alternative to NVIDIA's CUDA ecosystem.
 
-Modular Inc. has ambitious goals for Mojo's future. These include achieving full compatibility with the Python ecosystem and further enhancing its systems programming capabilities. Mojo is positioned to simplify the complexities of AI and machine learning programming while maintaining compatibility with existing Python code, ensuring a smooth transition for developers.
+### How to Learn
 
-### How to Learn:
-
-For those interested in learning Mojo, its compatibility with Project Jupyter provides a familiar environment for experimentation and development. Developers can gradually migrate code from Python to Mojo while benefiting from Mojo's performance and low-level control. Mojo aims to offer a unified language that builds upon Python's strengths while addressing its limitations, creating a more robust and efficient programming experience for AI and systems-level development.
-[Check out the Mojo programming manual](https://docs.modular.com/mojo/programming-manual.html)
+- **Official website**: [mojolang.org](https://mojolang.org/) has installation instructions and documentation. Mojo can be installed as a Python package, for example with `uv pip install mojo`.
+- **Manual**: the [Mojo manual](https://mojolang.org/docs/manual/) covers the language from the basics up.
+- **Roadmap**: the [Mojo roadmap](https://mojolang.org/docs/roadmap/) shows what is planned next.
+- **Source code**: [github.com/modular/modular](https://github.com/modular/modular).
+- **Community**: the [Modular forum](https://forum.modular.com/) for questions and discussion.
