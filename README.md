@@ -5,7 +5,7 @@ This repository is a collection of information and resources on various new prog
 
 ## Contributing
 
-Welcome contributions from everyone! If you know about a new programming language that should be included in this repository, please feel free to open an issue or submit a pull request. Please make sure your contributions follow the [Contribution Guidelines](https://github.com/multikitty/New-Programming-Languages-Showcase/blob/master/CONTRIBUTING.md).
+Welcome contributions from everyone! If you know about a new programming language that should be included in this repository, please feel free to open an issue or submit a pull request. Please make sure your contributions follow the [Contribution Guidelines](CONTRIBUTING.md).
 
 
 ## Table of Contents
@@ -18,10 +18,10 @@ Welcome contributions from everyone! If you know about a new programming languag
 
 Currently, the following programming languages are included in this repository:
 
-- [Mojo](https://github.com/multikitty/New-Programming-Languages-Showcase/blob/main/mojo-lang.md)
-- [Roc](https://github.com/multikitty/New-Programming-Languages-Showcase/blob/main/roc-lang.md)
-- [Carbon](https://github.com/multikitty/New-Programming-Languages-Showcase/blob/main/carbon-lang.md)
-- [SEMAPRAX](https://github.com/multikitty/New-Programming-Languages-Showcase/blob/main/semaprax-lang.md)
+- [Mojo](mojo-lang.md)
+- [Roc](roc-lang.md)
+- [Carbon](carbon-lang.md)
+- [SEMAPRAX](semaprax-lang.md)
 
 Please feel free to contribute to this list by submitting a pull request!
 
@@ -37,4 +37,4 @@ Please feel free to contribute to this list by submitting a pull request!
 
 ## License
 
-This repository is licensed under [MIT License](https://github.com/multikitty/New-Programming-Languages-Showcase/blob/master/LICENSE).
+This repository is licensed under [MIT License](LICENSE).
