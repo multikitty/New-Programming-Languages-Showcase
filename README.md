@@ -22,6 +22,7 @@ Currently, the following programming languages are included in this repository:
 - [Roc](roc-lang.md)
 - [Carbon](carbon-lang.md)
 - [SEMAPRAX](semaprax-lang.md)
+- [Gleam](gleam-lang.md)
 
 Please feel free to contribute to this list by submitting a pull request!
 
