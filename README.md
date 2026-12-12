@@ -23,6 +23,7 @@ Currently, the following programming languages are included in this repository:
 - [Carbon](carbon-lang.md)
 - [SEMAPRAX](semaprax-lang.md)
 - [Gleam](gleam-lang.md)
+- [Zig](zig-lang.md)
 
 Please feel free to contribute to this list by submitting a pull request!
 
